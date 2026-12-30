@@ -10,4 +10,4 @@ resources:
 images:
   - name: app-image
     newName: ghcr.io/taylordemo/k8s-gitops-observability
-    newTag: latest # the CI pipeline rewrites this line with the commit SHA
+    newTag: 45dc84bf0c51d0198677150aac7656e3edda9aff
